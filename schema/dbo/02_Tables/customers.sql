@@ -19,3 +19,4 @@ CREATE TABLE [dbo].[customers](
 	registrationDate DATE NOT NULL DEFAULT CAST(GETDATE() AS DATE),
 	subscriptionType VARCHAR(50) NOT NULL CHECK(subscriptionType IN ('Basic', 'Premium', 'Enterprise'))
 );
+GO
